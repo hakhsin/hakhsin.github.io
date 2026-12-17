@@ -1,0 +1,214 @@
+# ============================================================
+# Resume content for the online-resume theme.
+# ============================================================
+
+basic:
+  name: "محمد علی امینی"
+  title: "توسعه‌دهنده بک‌اند، علاقه‌مند به فلسفه و معماری نرم‌افزار"
+  avatar:
+    show: false
+    path: "assets/images/profile.png"
+
+contact:
+  email: "hakhsin@gmail.com"
+  website: "hakhsin.com"
+  github: "hakhsin"
+
+profile:
+  show: true
+  order: 1
+  title: "درباره من"
+  description: |
+    توسعه‌دهنده بک‌اند با تمرکز بر طراحی سیستم‌های مقیاس‌پذیر، خودکارسازی گردش‌کارهای
+    توسعه و ساخت پلتفرم‌های دانشنامه‌ای. تجربه عملی در معماری چندسرویسی با Docker،
+    طراحی API با Django، مدیریت پایگاه‌داده PostgreSQL و ساخت ابزارهای خط فرمان با Bash.
+
+    علاقه‌مند به معماری نرم‌افزار، DevOps، کیفیت کد و ساخت ابزارهایی که کار توسعه‌دهنده را
+    ساده‌تر و لذت‌بخش‌تر می‌کنند.
+
+    در کنار مهندسی، فلسفه برای من نه یک سرگرمی، بلکه چارچوبی برای اندیشیدن است؛
+    پرسش‌گری، شکاکیت روشمند و جست‌وجوی معنا در دل ساختارها. همین نگاه فلسفی است که
+    در طراحی سیستم‌ها، نام‌گذاری‌ها و حتی انتخاب واژه‌ها در پروژه‌های دانشنامه‌ای‌ام
+    بازتاب پیدا می‌کند.
+
+education:
+  show: true
+  order: 2
+  title: "تحصیلات"
+  description:
+  items:
+    - institution: "دانشگاه شهید بهشتی کرج"
+      link:
+      date:
+      major: "الکترونیک"
+      degree: "کاردانی"
+      description: |
+        تحصیل در رشته الکترونیک با تمرکز بر مدارهای الکترونیکی و
+        سیستم‌های دیجیتال.
+    - institution: "دانشگاه شمسی‌پور تهران"
+      link:
+      date:
+      major: "الکترونیک"
+      degree: "کارشناسی"
+      description: |
+        ادامه تحصیل در رشته الکترونیک در دانشگاه شمسی‌پور تهران - انصراف
+
+experience:
+  show: true
+  order: 3
+  title: "تجربیات"
+  description:
+  items:
+    - company: "سیستم‌های اطلاعاتی شخصی"
+      link:
+      tags: "پوشاسین، آگهسین، و ..."
+      date: "۱۳۹۵-۱۴۰۵"
+      role: "توسعه‌دهنده"
+      location: ""
+      description: |
+        طراحی و پیاده‌سازی سیستم‌های اطلاعاتی شخصی با هدف مدیریت داده‌ها، خودکارسازی
+        گردش‌کارها و ساخت ابزارهای کاربردی. این تجربه شامل طراحی معماری، پیاده‌سازی
+        بک‌اند با Django، مدیریت پایگاه‌داده PostgreSQL و استقرار با Docker است.
+
+project:
+  show: true
+  order: 4
+  title: "پروژه‌های متن‌باز"
+  description: "گزیده‌ای از پروژه‌های متن‌باز و ابزارهای توسعه"
+  items:
+    - name: "جَنْسین (Djansin)"
+      link: "https://github.com/hakhsin/djansin"
+      tags:
+        - Django
+        - Docker
+        - PostgreSQL
+        - Nginx
+        - Bash
+      date: "متن‌باز"
+      description: |
+        سیستم چندسرویسی مبتنی بر Docker برای توسعه و اجرای پروژه‌های Django.
+        شامل معماری چهارسرویسی (Nginx، Django، PostgreSQL، pgAdmin4)، دستیار خط فرمان
+        yarsin برای خودکارسازی دستورات، پشتیبانی از WebSocket با Daphne و Channels،
+        و ابزارهای کیفیت کد (flake8، black، isort، pytest).
+
+    - name: "رابَکْسین (Rabaksin)"
+      link: "https://github.com/hakhsin/rabaksin"
+      tags:
+        - Vue 3
+        - Nuxt
+        - Tailwind CSS
+        - Docker
+      date: "متن‌باز"
+      description: |
+        داشبورد فرانت‌اند چندزبانه با پشتیبانی کامل RTL/LTR، احراز هویت، چت بلادرنگ،
+        اعلان‌ها، پروفایل کاربری و تم‌های مختلف. استقرار با Docker و ابزارهای خط فرمان Yarsin.
+
+encyclopedia:
+  show: true
+  order: 5
+  title: "پروژه‌های دانشنامه‌ای"
+  description: "پلتفرم‌های دانشنامه‌ای و پایگاه‌های دانش در حال فعالیت"
+  items:
+    - name: "پایگاه دانش رایلم"
+      link: "https://kb.rayelm.ir"
+      tags:
+        - پایگاه دانش
+        - مستندات
+        - فلسفه
+      date: "فعال"
+      description: |
+        دانشنامه مقالات مربوط به علوم رایانه با نگاه فلسفی؛ جایی که مفاهیم فنی
+        از منظر پرسش‌های بنیادین بازخوانی می‌شوند.
+
+    - name: "فایزن"
+      link: "https://www.fayzen.ir"
+      tags:
+        - پلتفرم دانشنامه‌ای
+        - وب
+      date: "فعال"
+      description: |
+        دانشنامه مستندات فارسی آینده.
+
+    - name: "واژسین"
+      link: "https://www.vazhsin.ir"
+      tags:
+        - پلتفرم دانشنامه‌ای
+        - واژه‌نامه
+      date: "فعال"
+      description: |
+        دانشنامه واژه‌های نوساخت.
+
+    - name: "پیراواژ"
+      link: "https://www.piravazh.ir"
+      tags:
+        - پلتفرم دانشنامه‌ای
+        - وب
+      date: "فعال"
+      description: |
+        دانشنامه واژه‌های زبان‌های ایرانی.
+
+skill:
+  show: true
+  order: 6
+  title: "مهارت‌ها"
+  description: "تکنولوژی‌ها و ابزارهایی که در پروژه‌ها استفاده می‌کنم"
+  groups:
+    - name: "بک‌اند"
+      item: ["Python", "Django", "Django Channels", "Celery", "Redis"]
+    - name: "پایگاه‌داده"
+      item: ["PostgreSQL", "pgAdmin"]
+    - name: "زیرساخت و DevOps"
+      item: ["Docker", "Docker Compose", "Nginx", "Makefile"]
+    - name: "فرانت‌اند"
+      item: ["Vue 3", "Nuxt", "Tailwind CSS"]
+    - name: "ابزارهای توسعه"
+      item: ["Bash", "Git", "pytest", "flake8", "black", "isort", "ruff"]
+    - name: "مفاهیم"
+      item: ["معماری چندسرویسی", "WebSocket", "REST API", "i18n", "RTL/LTR"]
+
+language:
+  show: true
+  order: 7
+  title: "زبان‌ها"
+  description:
+  items:
+    - idiom: "فارسی"
+      level: "زبان مادری"
+    - idiom: "انگلیسی"
+      level: "سطح فنی — مطالعه مستندات و منابع"
+
+interest:
+  show: true
+  order: 8
+  title: "علایق"
+  description:
+  items:
+    - item: "فلسفه"
+      link:
+    - item: "معماری نرم‌افزار"
+      link:
+    - item: "ابزارهای خودکارسازی"
+      link:
+    - item: "پلتفرم‌های دانشنامه‌ای"
+      link:
+    - item: "کیفیت کد"
+      link:
+    - item: "پرسش‌گری و شکاکیت روشمند"
+      link:
+
+philosophy:
+  show: true
+  order: 9
+  title: "نگاه فلسفی"
+  description: "فلسفه به‌عنوان چارچوبی برای اندیشیدن، طراحی و پرسیدن"
+  items:
+    - item: "پرسش از بنیادها: هر سیستم، هر واژه و هر نام، پیش از آنکه «کار کند»، باید پرسیده شود که چرا این‌گونه است."
+      link:
+    - item: "شکاکیت روشمند: پذیرش اینکه هر طراحی می‌تواند بهتر باشد، و اینکه نقد، شرط رشد است."
+      link:
+    - item: "معنا در ساختار: نرم‌افزار فقط کد نیست؛ زبان است، روایت است و بازتابی از جهان‌بینی سازنده."
+      link:
+    - item: "فلسفهٔ زبان و نام‌گذاری: انتخاب واژه‌ها در پروژه‌های دانشنامه‌ای، خود کنشی فلسفی است."
+      link:
+    - item: "اخلاق مهندسی: مسئولیت در قبال کاربر، داده و آینده‌ای که سیستم‌ها می‌سازند."
+      link:

@@ -1,0 +1,38 @@
+# ============================================================
+# Site configuration
+# ============================================================
+
+title: "محمد علی امینی — رزومه"
+description: "توسعه‌دهنده بک‌اند | Django · Docker · PostgreSQL"
+baseurl: ""
+url: "https://hakhsin.github.io"
+remote_theme: XIANG-28/online-resume
+
+plugins:
+  - jekyll-remote-theme
+
+lang: fa
+open: true
+allow_search_engines: true
+text_direction: rtl
+section_title: none
+section_icon: false
+section_align: start
+section_line: dashed
+section_background: false
+link_icon: true
+site_footer: true
+theme_color: "#1DA1F2"
+contact_delimiter: "·"
+
+author:
+  name: "محمد علی امینی"
+  email: "hakhsin@gmail.com"
+  github: "hakhsin"
+  website: "https://hakhsin.com"
+
+# Markdown settings
+markdown: kramdown
+kramdown:
+  input: GFM
+  hard_wrap: false

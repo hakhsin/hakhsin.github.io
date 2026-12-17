@@ -1,0 +1,52 @@
+{%- assign encyclopedia = data.encyclopedia %}
+{%- if encyclopedia and encyclopedia.show %}
+<section class="project project-encyclopedia" style="order: {{ encyclopedia.order | default: 1 }}">
+  <div class="section-title">
+    <i class="section-icon fa-solid fa-folder-open"></i>
+    <h2>{{ encyclopedia.title }}</h2>
+  </div>
+
+  <div class="section-content">
+    {%- if encyclopedia.description.size > 0 %}
+    <div class="description markdown">
+      {{ encyclopedia.description | markdownify }}
+    </div>
+    {%- endif %}
+
+    {%- if encyclopedia.items %}
+    <div class="items">
+      {%- for item in encyclopedia.items %}
+      <div class="item">
+        {%- if item.name %}
+        <div class="row">
+          <div class="project-name">
+            {%- if item.link %}
+            <a href="{{ item.link }}" target="_blank">{{ item.name }}</a>
+            {%- else %}
+            <span>{{ item.name }}</span>
+            {%- endif %}
+            {%- if item.tags %}
+            <small>[{{ item.tags }}]</small>
+            {%- endif %}
+          </div>
+
+          {%- if item.date %}
+          <div class="date">
+            <span>{{ item.date }}</span>
+          </div>
+          {%- endif %}
+        </div>
+
+        {%- if item.description.size > 0 %}
+        <div class="description markdown">
+          {{ item.description | markdownify }}
+        </div>
+        {%- endif %}
+        {%- endif %}
+      </div>
+      {%- endfor %}
+    </div>
+    {%- endif %}
+  </div>
+</section>
+{%- endif %}

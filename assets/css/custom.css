@@ -1,0 +1,16 @@
+html,
+body {
+  direction: rtl;
+  text-align: right;
+  font-family: "Vazirmatn", Tahoma, Arial, sans-serif;
+}
+
+.wrapper,
+.section-content,
+.section-content .description,
+.items,
+.item,
+.row {
+  direction: rtl;
+  text-align: right;
+}
